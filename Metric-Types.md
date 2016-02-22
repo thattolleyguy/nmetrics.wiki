@@ -1,5 +1,5 @@
 There are 5 types of metrics
-* [Counter](Metric-Types|Counter)
+* [Counter](#Counter)
 * Gauge
 * Histogram
 * Meter
