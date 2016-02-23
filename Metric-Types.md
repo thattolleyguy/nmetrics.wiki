@@ -35,6 +35,8 @@ The value of a counter can be obtained by calling ````counter.Count````.
 
 ### Meter
 
+A meter is used for measure the rate at which an event has occurred. 
+
 ### Histogram
 
 
